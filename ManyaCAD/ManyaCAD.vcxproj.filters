@@ -1,0 +1,31 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="main.cpp" />
+    <ClCompile Include="core\i18n.cpp" />
+    <ClCompile Include="cnc\parser.cpp" />
+    <ClCompile Include="graphics\fixtures.cpp" />
+    <ClCompile Include="graphics\renderer.cpp" />
+    <ClCompile Include="graphics\sketch\cad.cpp" />
+    <ClCompile Include="ui\ui.cpp" />
+    <ClCompile Include="cnc\updater.cpp" />
+    <ClCompile Include="cnc\postprocessor.cpp" />
+    <ClCompile Include="cnc\tools.cpp" />
+    <ClCompile Include="graphics\model3d\solid_engine.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="core\types.h" />
+    <ClInclude Include="core\i18n.h" />
+    <ClInclude Include="cnc\parser.h" />
+    <ClInclude Include="graphics\fixtures.h" />
+    <ClInclude Include="graphics\renderer.h" />
+    <ClInclude Include="graphics\sketch\cad.h" />
+    <ClInclude Include="ui\ui.h" />
+    <ClInclude Include="graphics\sketch\sketch_types.h" />
+    <ClInclude Include="cnc\updater.h" />
+    <ClInclude Include="cnc\postprocessor.h" />
+    <ClInclude Include="cnc\tools.h" />
+    <ClInclude Include="graphics\model3d\solid_engine.h" />
+    <ClInclude Include="cnc\fanuc_post.h" />
+  </ItemGroup>
+</Project>

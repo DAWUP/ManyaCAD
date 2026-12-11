@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ManyaCAD/ManyaCAD.vcxproj" Id="a10f33b8-76f4-472f-a730-fe3372ea5e62" />
+</Solution>
